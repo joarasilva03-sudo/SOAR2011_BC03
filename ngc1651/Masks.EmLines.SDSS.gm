@@ -1,0 +1,27 @@
+11
+3690.0    3760.0    0.0  [OII]          3726+3729 emission line (alargado)
+3840.0    3900.0    0.0  [NeIII]        3869 emission line (alargado)
+3940.0    4000.0    0.0  Hepsilon       3970 emission line (alargado)
+4070.0    4135.0    0.0  Hdelta         4102 emission line (alargado)
+4310.0    4370.0    0.0  Hgamma         4340 emission line (alargado)
+4820.0    4900.0    0.0  Hbeta          4861 emission line (alargado)
+4920.0    5050.0    0.0  [OIII]         4959 & 5007 emission lines (alargado)
+5840.0    5940.0    0.0  HeI & NaD      5876 emission line & ~ 5890 ISM (alargado)
+6260.0    6340.0    0.0  [OI]           6300 emission line (alargado)
+6500.0    6640.0    0.0  Halpha & [NII] 6563, 6548 & 6583 emission lines (alargado)
+6670.0    6780.0    0.0  [SII]          6717 & 6731 emission lines (alargado)
+
+List of windows containing typical optical emission lines.
+They were checked against a sample of ~ 200 SDSS spectra.
+These are masked out (weight = 0) in the synthesis of the starlight spectrum.
+
+If you want to, on the contrary, given MORE weight to some windows
+(eg, key absorption features) do as in the example below for Ca II K &
+G-bands:
+
+3912.0	3952.0	2.0  CaII K         Give 2 X more weight to CaII K absorption!
+4278.0	4318.0	2.0  G-band         Give 2 X more weight to G-band absorption!
+
+OBS: In case of overlaping ranges, last entries take precedence!
+
+Cid@UFSC - 13/September/2003

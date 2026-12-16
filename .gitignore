@@ -1,0 +1,13 @@
+# Pastas pesadas, temporárias e executáveis (ignorados em qualquer aglomerado)
+BasesDir/
+boot_starlight_*/
+.ipynb_checkpoints/
+codigos teste/
+*.exe
+StarlightChains_*
+
+# Bloqueia todos os aglomerados por padrão
+ngc*/
+
+# Aglomerados liberados (adicione novos abaixo com !ngcXXXX/)
+!ngc1651/

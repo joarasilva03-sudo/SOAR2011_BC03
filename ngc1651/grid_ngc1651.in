@@ -1,0 +1,24 @@
+1                                                [Number of fits to run]
+/home/planetarium/STARLIGHTv04/dados/bases/BasesDir_BC03/                                      [base_dir]
+./                                               [obs_dir]
+./                                               [mask_dir]
+./saida/                                         [out_dir]
+-2007200                                         [your phone number]
+5735                                             [llow_SN]
+5755                                            [lupp_SN]
+3750                                             [Olsyn_ini]
+6150                                             [Olsyn_fin]
+1.0                                              [Odlsyn]
+1.0                                              [fscale_chi2]
+FIT                                              [FIT/FXK]
+1                                                [IsErrSpecAvailable]
+0                                                [IsFlagSpecAvailable]
+ngc1651_ascii.txt ngc1651.config Base.BC03.LMC.txt Masks.EmLines.SDSS.gm CAL 0.0 20.0 NGC1651_BC003_10dl.out
+#problema no arquivo configuracao (mudei os intervalos com valores que vieram da normalizacao) OK
+#none mask teste OK
+#primeira linha indicando o numero de bases OK
+# erro:At line 3091 (bases do (base_reduzida) estacom com um nome diferente das que estavam na pasta baseR2000
+#erro: At line 1346 of file /home/cid/StarlightChains_v04.for (colocar o numero de bases que voce tem no arquivo base)
+#erro: At line 1456 of file /home/cid/StarlightChains_v04.for (coloquei none ao inves de um arquivo.txt 0 na mascara)
+#erro: At line 922 of file /home/cid/StarlightChains_v04.for (arquivo configuracao vazio)
+#erro: [ReadSpecWithHeader] BUG! N > Nl_max!!        25000 Numero de linhas das bases acima de 25000 reduzimos para 24999
