@@ -57,7 +57,7 @@ Para garantir comparabilidade direta entre os dois códigos:
 
 | Parâmetro | Configuração Padronizada |
 | :--- | :--- |
-| **Faixa espectral de ajuste** | 3750 – 6150 Å (em repouso) |
+| **Faixa espectral de ajuste** | inicio – fim Å (igual para os dois softers) |
 | **Janela de normalização ($\lambda_{\text{norm}}$)** | 5735 – 5755 Å |
 | **Lei de extinção** | Calzetti (2000) — `CAL` ($R_V = 4{,}05$) |
 | **Casamento de resolução** | $\text{FWHM}_{\text{tem}} = 3{,}0\text{ \AA} \rightarrow \text{FWHM}_{\text{obs}} = 3{,}33\text{ \AA}$ (SOAR) |
